@@ -40,7 +40,9 @@ public class MokshaPatamTest {
 
     @Test
     @Timeout(value = 100, unit = TimeUnit.MILLISECONDS)
-    public void testLarger() {setTestData(6);}
+    public void testLarger() {
+        setTestData(6);
+    }
 
     @Test
     @Timeout(value = 100, unit = TimeUnit.MILLISECONDS)

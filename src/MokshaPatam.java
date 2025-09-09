@@ -1,3 +1,4 @@
+import java.util.Arrays;
 import java.util.LinkedList;
 import java.util.Queue;
 
@@ -61,6 +62,7 @@ public class MokshaPatam {
 
             // If we've reached the last square return the move count
             if (location == boardsize) {
+                System.out.println(moveCount);
                 return moveCount;
             }
 
